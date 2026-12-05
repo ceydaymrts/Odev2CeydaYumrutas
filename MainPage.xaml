@@ -1,0 +1,44 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="Odev2CeydaYumrutas.MainPage"
+             Title="Ana Sayfa">
+    <ScrollView>
+        <VerticalStackLayout
+            Padding="30,0"
+            Spacing="25">
+            <Image
+                Source="ceyda.jpg"
+                HeightRequest="185"
+                Aspect="AspectFit"
+                SemanticProperties.Description="dot net bot in a submarine number ten" />
+            <Label
+             Text="HOŞ GELDİNİZ"
+    FontSize="28"
+    FontAttributes="Bold"
+    TextColor="Purple"
+    HorizontalOptions="Center"/>
+
+            <Label    Text="Bartın Üniversitesi"
+    FontSize="18"
+    HorizontalOptions="Center"
+    TextColor="Gray"/>
+
+            <Label     Text="Bilgisayar Mühendisliği"
+    FontSize="17"
+    HorizontalOptions="Center"
+    TextColor="Gray"/>
+
+            <Label  Text="GÖRSEL PROGRAMLAMA - ÖDEV 2"
+    FontSize="20"
+    FontAttributes="Bold"
+    HorizontalOptions="Center"
+    TextColor="Purple"/>
+            <Label Text="Ceyda Yumrutaş"
+    FontSize="24"
+    FontAttributes="Bold"
+    HorizontalOptions="Center"/>
+        </VerticalStackLayout>
+    </ScrollView>
+
+</ContentPage>

@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage
+    xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+    xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+    x:Class="Odev2CeydaYumrutas.KrediHesaplamaPage"
+    Title="Kredi Hesaplama"
+    BackgroundColor="#F5F3FF">
+
+    <ScrollView>
+        <VerticalStackLayout Padding="25" Spacing="18">
+
+            <Label
+                Text="KREDİ HESAPLAMA"
+                FontSize="26"
+                FontAttributes="Bold"
+                TextColor="#4932A8"
+                HorizontalOptions="Center"/>
+
+            <Label
+                Text="Kredi bilgilerinizi girerek ödeme planınızı hesaplayın."
+                FontSize="14"
+                TextColor="Gray"
+                HorizontalTextAlignment="Center"/>
+
+            <Label
+    Text="Kredi Türü"
+    FontAttributes="Bold"
+    TextColor="#51476D"/>
+
+            <Picker
+    x:Name="KrediTuruPicker"
+    Title="Kredi türünü seçiniz"
+    BackgroundColor="#F4F0F8"
+    TextColor="#292342">
+                <Picker.Items>
+                    <x:String>İhtiyaç Kredisi</x:String>
+                    <x:String>Taşıt Kredisi</x:String>
+                    <x:String>Konut Kredisi</x:String>
+                </Picker.Items>
+            </Picker>
+
+            <Label Text="Kredi Tutarı (TL)"
+                   FontAttributes="Bold"
+                   TextColor="#4932A8"/>
+
+            <Entry
+                x:Name="KrediTutariEntry"
+                Placeholder="Örn: 100000"
+                Keyboard="Numeric"
+                BackgroundColor="White"/>
+
+            <Label Text="Aylık Faiz Oranı (%)"
+                   FontAttributes="Bold"
+                   TextColor="#4932A8"/>
+
+            <Entry
+                x:Name="FaizOraniEntry"
+                Placeholder="Örn: 2,5"
+                Keyboard="Numeric"
+                BackgroundColor="White"/>
+
+            <Label Text="Vade (Ay)"
+                   FontAttributes="Bold"
+                   TextColor="#4932A8"/>
+
+            <Entry
+                x:Name="VadeEntry"
+                Placeholder="Örn: 24"
+                Keyboard="Numeric"
+                BackgroundColor="White"/>
+
+            <Button
+                Text="HESAPLA"
+                BackgroundColor="#7053C9"
+                TextColor="White"
+                CornerRadius="15"
+                HeightRequest="55"
+                Clicked="OnHesaplaClicked"/>
+
+            <Label
+                x:Name="SonucLabel"
+                Text="Aylık taksit ve toplam ödeme burada gösterilecek."
+                FontSize="17"
+                TextColor="#4932A8"
+                HorizontalTextAlignment="Center"/>
+
+        </VerticalStackLayout>
+    </ScrollView>
+
+</ContentPage>

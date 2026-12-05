@@ -1,0 +1,101 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage
+    xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+    xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+    x:Class="Odev2CeydaYumrutas.RenkSeciciPage"
+    Title="Renk Atölyesi"
+    BackgroundColor="#F8F5EF">
+
+    <ScrollView>
+        <VerticalStackLayout Padding="25" Spacing="20">
+
+            <Label Text="Renk Atölyem"
+                   FontSize="30"
+                   FontAttributes="Bold"
+                   TextColor="#333333"
+                   HorizontalOptions="Center"/>
+
+            <Label Text="Kendi rengini kendin oluştur!"
+                   FontSize="16"
+                   TextColor="#777777"
+                   HorizontalOptions="Center"/>
+
+            <Border x:Name="RenkOnizleme"
+                    BackgroundColor="#808080"
+                    StrokeThickness="0"
+                    HeightRequest="130"
+                    StrokeShape="RoundRectangle 20">
+
+                <Label Text="RENK ÖNİZLEMESİ"
+                       TextColor="White"
+                       FontAttributes="Bold"
+                       FontSize="18"
+                       HorizontalOptions="Center"
+                       VerticalOptions="Center"/>
+            </Border>
+
+            <VerticalStackLayout Spacing="8">
+                <Label Text="🔴 Kırmızı"
+                       FontSize="18"
+                       FontAttributes="Bold"/>
+                <Label x:Name="RedLabel" Text="128"/>
+                <Slider x:Name="RedSlider"
+                        Minimum="0" Maximum="255" Value="128"
+                        ValueChanged="OnColorSliderChanged"/>
+            </VerticalStackLayout>
+
+            <VerticalStackLayout Spacing="8">
+                <Label Text="🟢 Yeşil"
+                       FontSize="18"
+                       FontAttributes="Bold"/>
+                <Label x:Name="GreenLabel" Text="128"/>
+                <Slider x:Name="GreenSlider"
+                        Minimum="0" Maximum="255" Value="128"
+                        ValueChanged="OnColorSliderChanged"/>
+            </VerticalStackLayout>
+
+            <VerticalStackLayout Spacing="8">
+                <Label Text="🔵 Mavi"
+                       FontSize="18"
+                       FontAttributes="Bold"/>
+                <Label x:Name="BlueLabel" Text="128"/>
+                <Slider x:Name="BlueSlider"
+                        Minimum="0" Maximum="255" Value="128"
+                        ValueChanged="OnColorSliderChanged"/>
+            </VerticalStackLayout>
+
+            <Border BackgroundColor="White"
+                    StrokeThickness="0"
+                    Padding="15"
+                    StrokeShape="RoundRectangle 12">
+
+                <VerticalStackLayout Spacing="10">
+                    <Label Text="Renk Kodun"
+                           FontSize="16"
+                           TextColor="#555555"
+                           HorizontalOptions="Center"/>
+
+                    <Label x:Name="HexLabel"
+                           Text="#808080"
+                           FontSize="27"
+                           FontAttributes="Bold"
+                           TextColor="#333333"
+                           HorizontalOptions="Center"/>
+                </VerticalStackLayout>
+            </Border>
+
+            <Button Text="Renk Kodunu Kopyala"
+                    BackgroundColor="#333333"
+                    TextColor="White"
+                    CornerRadius="12"
+                    Clicked="OnCopyClicked"/>
+
+            <Button Text="🎲 Rastgele Renk Oluştur"
+                    BackgroundColor="#E58B55"
+                    TextColor="White"
+                    CornerRadius="12"
+                    Clicked="OnRandomColorClicked"/>
+
+        </VerticalStackLayout>
+    </ScrollView>
+</ContentPage>
